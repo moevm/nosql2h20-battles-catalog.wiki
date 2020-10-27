@@ -2,16 +2,15 @@
 ## Графическое представление
 ```json
 {
-  "_id": 12312312,
+  "battle_id": 123,
   "name": "battle name",
   "war": "war name",
   "datetime_min": "ISO 8601 start datetime",
   "datetime_max": "ISO 8601 end datetime",
-  "attacker_won": "bool: true/false",
   "actors": [
     {
       "actor_name": "actor name",
-      "is_attacker": "bool: true/false",
+      "is_winner": "bool: true/false",
       "army_name": "army name",
       "initial_state": "number",
       "casualties": "number/unknown(0)",
